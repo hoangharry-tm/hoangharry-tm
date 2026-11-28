@@ -1,53 +1,46 @@
-# 🍃 Minh Hoang Ton
+# Minh Hoang Ton
 
-_Contact me: [@LinkedIn][Link_to_LinkedIn], [@Email/University][Mailto_QueensuMail] - `minhhoang.ton@queensu.ca`, [@Email/Gmail][Mailto_WorkMail] - `tonminhhoang.work@gmail.com`_
+**Computing & Mathematics @ Queen's University** · I build backend and developer-security tooling in Go, with LLMs where they actually help.
 
-_Professional info: [Resume]()_ | _Notable activities:_ \[Grab x UNDP\] Grab the Future Hackathon 2026
+Looking for **Summer 2027 software / AI engineering internships**. Available from **May 2027** for 4-month roles or 12–16-month placements (Queen's QUIP). Based in Kingston, ON; open to anywhere in Canada.
 
-### 🌱 Getting to know me
+[LinkedIn](https://www.linkedin.com/in/minh-hoang-ton) · [minhhoang.ton@queensu.ca](mailto:minhhoang.ton@queensu.ca)
 
-<img align="right" alt="GIF" width="300" src="https://media.tenor.com/3NzYBPkG7IMAAAAM/snoopy-woodstock.gif">
+---
 
-Dear friends and recruiters,
+## Currently building
 
-It's my best pleasure to meet you here! My name is Minh Hoang Ton, a passionate Computer
-Science student at Queen's University. I love exploring new technologies and
-applying them to solve real-world problems. My interest is a soft blend of software
-development, machine learning, and cybersecurity. I've always been eager to learn and
-collaborate on exciting projects.
+- **A Go static-analysis security scanner for AI-assisted codebases.** It uses code-property-graph taint analysis to decide where an LLM should reason, so the model only looks at code that matters. It also catches hallucinated dependencies and security regressions between commits. Public release and an OWASP Benchmark scorecard against Semgrep and CodeQL are coming.
+- **A self-hosted multi-agent system, run as infrastructure-as-code.** Agents run in rootless, capability-dropped sandboxes on a server with no inbound ports. Backups are tested by an automated monthly restore. A write-up is coming.
 
-If you're wondering about my leadership and communication skills... rest assured, I've
-always been working with a team of Claude Code, Codex, and DeepSeek agents 😗
+<!-- At launch: replace each bullet with a full "Featured" section (problem, how it works, stack, measured results) and a repo link. -->
 
-_Facts about me_
+---
 
-- I'm Vietnamese 🇻🇳, and I'm proud of that!
-- I love playing guitar 🎸 and singing 🎤
-- I'm bad at things, but continuous experimenting and learning led me to places I haven't thought of.
+## Experience
 
-### 🪴 Journey in Computer Science so far
+**AI Intern, VNG Group (ZingPlay Studio)**, Ho Chi Minh City · Jun–Aug 2026
+Built an agentic dynamic security-testing tool on the OpenAI SDK. It runs attacks in a sandbox, reasons about the code, and keeps an auditable record of every agent decision.
+<!-- Add back only if this part was yours: "Implemented the scanning pipeline in Go using concurrency, streaming and caching." -->
 
-Here are projects that I'm working on:
+**Software Engineer Intern, Bravo Software**, Ho Chi Minh City · May–Jun 2026
+Shipped an internal WebRTC screen-sharing platform with SSO, persistent rooms and integration into the company's office-management app. Built a Vue + Go reception app covering document intake and routing, recipient notifications, and PIN-confirmed package pickup.
 
-1. ZeroTrust.sh [_(Go to project ⇲)_][Project_ZeroTrust_sh]
-   - This project is built while I'm interning at VNG Group - ZingPlay Studio.
-   - The **purpose** of this tool is to scan vulnerabilities in codebases in today's landscape, where
-     coding agentic workflows are deeply integrated into the development cycles.
-   - The **challenge** is how to use LLM to scan for vulnerabilities in large codebase with accuracy, sophisticated reasonings, but
-     economical to run.
-2. Aethel Workspace [_(Go to project ⇲)_][Project_Aethel_Workspace]
-   - A smart office application that I built while I was interning at Bravo Software JSC [_(Company's Website)_](<https://www.bravo.com.vn>)
-   - This project resolves one single pain point that Bravo is facing: complex documents routing & tracking incoming-outcomming documents.
-   - The **challenge** are: complex business logics, ability to customize the UI, logics, and queries statements for maximum control over information can be queried.
+**Full-Stack Developer, WebStraw — Medevi**, Kingston · Nov 2025–Mar 2026
+Built a Next.js front end with TanStack Query caching for data fetching and mutations, on top of a FastAPI backend.
 
-Courses from the University I took that inspired me: **Computer Architecture** and
-**System-level Programming**.
+**Teaching Assistant, CISC 235 (Data Structures), Queen's University** · Dean's Honours List
 
-<!-- It makes me think, why not take it further? So I did! I started learning more by -->
-<!-- doing the following projects: -->
+---
 
-[Link_to_LinkedIn]: https://www.linkedin.com/in/minh-hoang-ton
-[Mailto_QueensuMail]: mailto:minhhoang.ton@queensu.ca
-[Mailto_WorkMail]: mailto:tonminhhoang.work@gmail.com
-[Project_ZeroTrust_sh]: https://github.com/hoangharry-tm/ZeroTrust.sh.git
-[Project_Aethel_Workspace]: https://github.com/hoangharry-tm/aethel-workspace/tree/dev#
+## Toolbox
+
+- **Languages:** Go, Python, TypeScript, Java, C/C++, SQL, Bash; learning Zig
+- **Backend & data:** Postgres, FastAPI, REST, OAuth2/JWT, WebRTC
+- **Frontend:** React, Next.js, Vue/Nuxt, TanStack Query
+- **Security & analysis:** static analysis (CPG, taint), Joern, Semgrep/OpenGrep, Trivy, Sigstore; Google Cybersecurity Certificate
+- **Infra:** Linux, Docker (rootless), systemd, Tailscale, Nix, GitHub Actions
+
+---
+
+Outside of code I play guitar and sing. I'm from Vietnam 🇻🇳 and studying in Canada.
