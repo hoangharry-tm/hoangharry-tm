@@ -6,8 +6,6 @@ Looking for **Summer 2027 software / AI engineering internships**. Available fro
 
 [LinkedIn](https://www.linkedin.com/in/minh-hoang-ton) · [minhhoang.ton@queensu.ca](mailto:minhhoang.ton@queensu.ca)
 
----
-
 ## Currently building
 
 - **A Go static-analysis security scanner for AI-assisted codebases.** It uses code-property-graph taint analysis to decide where an LLM should reason, so the model only looks at code that matters. It also catches hallucinated dependencies and security regressions between commits. Public release and an OWASP Benchmark scorecard against Semgrep and CodeQL are coming.
@@ -15,12 +13,11 @@ Looking for **Summer 2027 software / AI engineering internships**. Available fro
 
 <!-- At launch: replace each bullet with a full "Featured" section (problem, how it works, stack, measured results) and a repo link. -->
 
----
-
 ## Experience
 
 **AI Intern, VNG Group (ZingPlay Studio)**, Ho Chi Minh City · Jun–Aug 2026
 Built an agentic dynamic security-testing tool on the OpenAI SDK. It runs attacks in a sandbox, reasons about the code, and keeps an auditable record of every agent decision.
+
 <!-- Add back only if this part was yours: "Implemented the scanning pipeline in Go using concurrency, streaming and caching." -->
 
 **Software Engineer Intern, Bravo Software**, Ho Chi Minh City · May–Jun 2026
@@ -30,8 +27,6 @@ Shipped an internal WebRTC screen-sharing platform with SSO, persistent rooms an
 Built a Next.js front end with TanStack Query caching for data fetching and mutations, on top of a FastAPI backend.
 
 **Teaching Assistant, CISC 235 (Data Structures), Queen's University** · Dean's Honours List
-
----
 
 ## Toolbox
 
