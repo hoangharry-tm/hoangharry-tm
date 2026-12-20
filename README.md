@@ -9,7 +9,7 @@ Looking for **Summer 2027 software / AI engineering internships**. Available fro
 ## Currently building
 
 - **[ZeroTrust.sh](https://github.com/hoangharry-tm/ZeroTrust.sh) — a white-box agentic penetration tester for web apps.** It boots the target from its own source and compose file in an isolated Docker sandbox, lets an LLM agent team attack it, and reports only the vulnerabilities whose exploit a deterministic oracle confirmed on a freshly reset target — "no exploit, no report." I designed the architecture and the agent team and built it with Claude Code; it's a from-scratch Go rewrite with a reproducible benchmark apparatus. A benchmark scorecard is coming.
-- **[A self-hosted multi-agent system](https://github.com/hoangharry-tm/self-hosted-agent-company), run as infrastructure-as-code.** Specialized agents run in rootless, capability-dropped sandboxes on a server with no inbound ports. Backups are tested by an automated monthly restore. I run it daily.
+- **[A self-hosted multi-agent system](https://github.com/hoangharry-tm/agentry), run as infrastructure-as-code.** Specialized agents run in rootless, capability-dropped sandboxes on a server with no inbound ports. Backups are tested by an automated monthly restore. I run it daily.
 
 ## Experience
 
