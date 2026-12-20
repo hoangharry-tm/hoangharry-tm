@@ -13,16 +13,16 @@ Looking for **Summer 2027 software / AI engineering internships**. Available fro
 
 ## Experience
 
-**Researcher, Medevi**, Kingston · Oct 2026–Present
+**Researcher, Medevi**, Kingston · Oct 2026–Present<br>
 Leading a 3-person team building a pre-registered benchmark that tests whether small extraction models paired with deterministic calculator code can match GPT-4o agents on clinical calculations. Co-wrote the study protocol; building the Python/Bash evaluation harness and infrastructure that host and score every model. Prototyping researcher-facing tools in SolidJS and React, and presenting progress to the lab weekly.
 
-**Full-Stack Developer, Medevi**, Kingston · Nov 2025–Mar 2026
+**Full-Stack Developer, Medevi**, Kingston · Nov 2025–Mar 2026<br>
 Built the first version of Medevi's web platform end to end (Next.js, TypeScript, FastAPI), working directly with the VP to turn early product ideas into features; the product still runs on this foundation. Added client-side caching with TanStack Query and moved the Python backend to uv and uvicorn for reproducible deploys.
 
-**AI Intern, VNG Group (ZingPlay Studio)**, Ho Chi Minh City · Jun–Aug 2026
+**AI Intern, VNG Group (ZingPlay Studio)**, Ho Chi Minh City · Jun–Aug 2026<br>
 Designed and built, with Claude Code, an AI-assisted security scanner: static code-graph analysis (Joern, OpenGrep, Trivy) paired with an LLM reviewer (OpenAI SDK, Ollama) making capped, logged queries, with PostgreSQL scan history, an opt-in Docker sandbox, and an OWASP Benchmark scoring harness. Demoed to the studio's engineers.
 
-**Software Engineer Intern, Bravo Software**, Ho Chi Minh City · May–Jun 2026
+**Software Engineer Intern, Bravo Software**, Ho Chi Minh City · May–Jun 2026<br>
 Adapted an open-source WebRTC tool for internal screen sharing — built the UI and room features (numeric room IDs and session teardown); used by about 200 employees after a separate team integrated it into the company's office app. Built the Aethel Workspace reception app (Go + PostgreSQL backend, ~50 REST endpoints over 22 migrations, Nuxt/Vue frontend): document intake and department routing, live (SSE) notifications, role-based access control, JWT + Argon2id auth, and a hash-chained audit log — a prototype demoed to management.
 
 **Teaching Assistant, CISC 235 (Data Structures), Queen's University** · Dean's Honours List
