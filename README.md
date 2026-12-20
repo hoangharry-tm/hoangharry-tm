@@ -14,7 +14,7 @@ Looking for **Summer 2027 software / AI engineering internships**. Available fro
 ## Experience
 
 **Researcher, Medevi**, Kingston · Oct 2026–Present
-Leading a 3-person team building a pre-registered benchmark that tests whether small extraction models paired with deterministic calculator code can match GPT-4o agents on clinical calculations (~4,000 cases, ~25 systems). Co-wrote the study protocol; building the Python/Bash evaluation harness and infrastructure that host and score every model. Prototyping researcher-facing tools in SolidJS and React, and presenting progress to the lab weekly.
+Leading a 3-person team building a pre-registered benchmark that tests whether small extraction models paired with deterministic calculator code can match GPT-4o agents on clinical calculations. Co-wrote the study protocol; building the Python/Bash evaluation harness and infrastructure that host and score every model. Prototyping researcher-facing tools in SolidJS and React, and presenting progress to the lab weekly.
 
 **Full-Stack Developer, Medevi**, Kingston · Nov 2025–Mar 2026
 Built the first version of Medevi's web platform end to end (Next.js, TypeScript, FastAPI), working directly with the VP to turn early product ideas into features; the product still runs on this foundation. Added client-side caching with TanStack Query and moved the Python backend to uv and uvicorn for reproducible deploys.
