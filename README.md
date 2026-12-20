@@ -30,7 +30,7 @@ Adapted an open-source WebRTC tool for internal screen sharing — built the UI 
 ## Toolbox
 
 - **Languages:** Go, Zig, Python, TypeScript, Java, C/C++, SQL, Bash
-- **Backend & data:** Postgres, SQLite / libSQL (Turso), DuckDB, FastAPI, REST, OAuth2/JWT, WebRTC; studying database internals (OLTP/OLAP/HTAP engines — MySQL, Vitess, TigerBeetle, Snowflake) and designing a storage engine from scratch
+- **Backend & data:** Postgres, SQLite / libSQL (Turso), DuckDB, FastAPI, REST, OAuth2/JWT, WebRTC, database internals (OLTP/OLAP/HTAP — MySQL, Vitess, TigerBeetle, Snowflake), storage-engine design
 - **Frontend:** React, Next.js, Vue/Nuxt, SolidJS, TanStack Query, HTML/CSS
 - **Security & analysis:** static analysis (CPG, taint), Joern, Semgrep/OpenGrep, Trivy, Sigstore; Google Cybersecurity Certificate
 - **Infra:** Linux, Docker, systemd, Tailscale, Nix, GitHub Actions
